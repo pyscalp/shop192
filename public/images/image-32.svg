@@ -1,0 +1,2 @@
+<!-- public/images/fish-2.svg -->
+<svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg"><path d="M 20,50 A 80,40 0 1 1 180,50 A 80,40 0 1 1 20,50" fill="#1B263B"/><path d="M 180 50 L 150 20 L 150 80 Z" fill="#FFD700"/><circle cx="40" cy="50" r="5" fill="#E0E1DD"/></svg>
